@@ -62,6 +62,9 @@ function Home() {
                 <a href="#contact" className="button bg-marigold text-ink hover:bg-white">
                   Me contacter
                 </a>
+                <a href={contact.cv} download="CV-Hugo-Poisot.pdf" className="button border-white/40 hover:border-white">
+                  Télécharger mon CV
+                </a>
                 <a href={contact.linkedin} className="button border-white/40 hover:border-white">
                   Voir mon LinkedIn
                 </a>
@@ -156,6 +159,9 @@ function Home() {
               </a>
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
+              <a href={contact.cv} download="CV-Hugo-Poisot.pdf" className="button border-white/40 hover:border-white">
+                Télécharger mon CV
+              </a>
               <a href={contact.linkedin} className="button border-white/40 hover:border-white">
                 LinkedIn
               </a>

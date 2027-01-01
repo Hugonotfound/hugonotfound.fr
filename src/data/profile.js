@@ -4,6 +4,8 @@ export const contact = {
   email: "contact@hugonotfound.fr",
   linkedin: "https://www.linkedin.com/in/hugopoisot/",
   github: "https://github.com/Hugonotfound",
+  // Fichier à remplacer dans public/ quand le CV change.
+  cv: "/cv-hugo-poisot.pdf",
 };
 
 export const experiences = [
