@@ -1,6 +1,8 @@
-# hugonotfound.fr
+# Hugo Poisot, site personnel
 
-Bienvenue sur le dépôt de mon site web personnel ! Ce projet sert de portfolio pour présenter mes compétences, mes projets et me permettre d'être contacté.
+Bienvenue sur le dépôt de mon site web personnel ! Il présente mon parcours de chef de projet IT, mes compétences et mes projets, et permet de me contacter.
+
+Tout le contenu (expériences, formation, compétences, liens) se modifie dans `src/data/profile.js`.
 
 Le site est construit avec des technologies web modernes pour offrir une expérience rapide et réactive.
 
@@ -82,4 +84,4 @@ Assurez-vous d'avoir les éléments suivants installés :
 
 ## Auteur
 
-*   **Hugonotfound**
+*   **Hugo Poisot**
